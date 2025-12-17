@@ -1,4 +1,4 @@
-# AutomationZ Server Health with (optional) discord webhook
+# AutomationZ Server Health with (optional) discord webhook [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R51QD7BU)
 [![Dashboard_Server_Health.png](https://i.postimg.cc/c46CBGny/Dashboard_Server_Health.png)](https://postimg.cc/mtfTTqj8)
 
 **AutomationZ Server Health** is a lightweight desktop tool that monitors your server logs (via FTP/FTPS or local files) and summarizes **errors**, **warnings**, and **crash hits** — with optional **Discord webhook alerts**.
