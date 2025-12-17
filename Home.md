@@ -1,7 +1,5 @@
+# AutomationZ Server Health with (optional) discord webhook
 [![Dashboard_Server_Health.png](https://i.postimg.cc/c46CBGny/Dashboard_Server_Health.png)](https://postimg.cc/mtfTTqj8)
-# Dashboard
-
-# AutomationZ Server Health
 
 **AutomationZ Server Health** is a lightweight desktop tool that monitors your server logs (via FTP/FTPS or local files) and summarizes **errors**, **warnings**, and **crash hits** — with optional **Discord webhook alerts**.
 
@@ -121,6 +119,33 @@ You don’t need to create them manually.
 See: **docs/LOG_PRESETS.md** for ready-to-copy examples.
 
 ---
+
+## Buttons
+
+- **Test Connection**  
+  Tests FTP/FTPS login for the currently selected profile.
+
+- **Fetch Now**  
+  Downloads the enabled watches and scans them immediately.
+
+- **Start Monitor / Stop**  
+  Runs the same scan automatically every tick interval (see Settings).
+
+## Health Summary
+
+- **Status**: Stable / Warning / Error (based on findings)
+- **Last crash**: last crash line detected (if any)
+- **Crash hits (7d)**: crash patterns detected recently (simple rolling count)
+
+## Recent Events
+
+Shows only the important lines (warnings/errors/crash hits).  
+If there are no problems, you’ll see a “No events” message — that’s normal.
+
+[![Dashboard_Server_Health.png](https://i.postimg.cc/c46CBGny/Dashboard_Server_Health.png)](https://postimg.cc/mtfTTqj8)
+# Dashboard
+
+The Dashboard is where you run scans and see the overall health.
 
 ## Buttons
 
