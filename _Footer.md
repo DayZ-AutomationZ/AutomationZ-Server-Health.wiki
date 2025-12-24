@@ -9,3 +9,4 @@ If these tools save you time or help your community, consider supporting develop
 Created by **Danny van den Brande**  
 DayZ AutomationZ
 
+[![Automationz.png](https://i.postimg.cc/G29qvGJ3/Automationz.png)](https://postimg.cc/DJkrTWMR)
